@@ -11,7 +11,7 @@ import { SnackbarProvider, MaterialDesignContent } from "notistack";
 
 import ConfigureWorkspace from "./pages/ConfigureWorkspace/ConfigureWorkspace";
 import Workspace from "./pages/Workspace/Workspace";
-
+import { BCVNavigationProvider } from "pankosmia-bcv-muncher";
 import "./index.css";
 
 function AppLayout() {
@@ -51,7 +51,9 @@ function AppLayout() {
       maxSnack={6}
     >
       <Box className="my-wrapper">
-        <Outlet />
+        <BCVNavigationProvider>
+          <Outlet />
+        </BCVNavigationProvider>
       </Box>
     </SnackbarProvider>
   );

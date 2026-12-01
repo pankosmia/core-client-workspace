@@ -12,6 +12,7 @@ import {
   BcvNotesViewerMuncher,
   BcvNotesEditorMuncher,
   BcvQuestionsViewerMuncher,
+  useBCVNavigation,
 } from "pankosmia-bcv-muncher";
 
 import { BcvArticlesViewerMuncher } from "pankosmia-bcv_articles-muncher";
@@ -45,6 +46,7 @@ import {
 } from "pankosmia-rcl";
 function WorkspaceCard({ metadata, style, distractionModeCount }) {
   const [modified, setModified] = useState(false);
+  const navigationBcv = useBCVNavigation();
 
   const { bcvRef } = useContext(bcvContext);
   const { systemBcv } = useContext(bcvContext);
@@ -148,6 +150,7 @@ function WorkspaceCard({ metadata, style, distractionModeCount }) {
             i18nRef={i18nRef}
             systemBcv={systemBcv}
             bcvRef={bcvRef}
+            navigation={navigationBcv}
             currentProjectRef={currentProjectRef}
           />
         )}
@@ -229,6 +232,7 @@ function WorkspaceCard({ metadata, style, distractionModeCount }) {
           i18nRef={i18nRef}
           systemBcv={systemBcv}
           bcvRef={bcvRef}
+          navigation={navigationBcv}
           currentProjectRef={currentProjectRef}
         />
       </div>

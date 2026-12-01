@@ -41,8 +41,8 @@ importers:
         specifier: 0.1.1
         version: 0.1.1(577acd0bf1f02c9d45e6ca9ed5366474)
       pankosmia-bcv-muncher:
-        specifier: 0.2.21
-        version: 0.2.21(00fc05015f13d31aced77b958d818f39)
+        specifier: 0.2.23
+        version: 0.2.23(00fc05015f13d31aced77b958d818f39)
       pankosmia-bcv_articles-muncher:
         specifier: 0.1.1
         version: 0.1.1(01d8fd42b9aea15c20af395fe58917bc)
@@ -5083,10 +5083,10 @@ packages:
       react-dom: 19.2.8
       react-router-dom: 7.9.4
 
-  pankosmia-bcv-muncher@0.2.21:
+  pankosmia-bcv-muncher@0.2.23:
     resolution:
       {
-        integrity: sha512-Wb2VYTr0/DNYVbTV6fPAU+gGQDWuidRZ6K2AkWT8whHmosPGAW5eqNO8me1LGSXos3csq23a7Wae/nT5k8MT1A==,
+        integrity: sha512-r8Pr3pMhXXFNl98NVBNXOQgjgBxrzi0iftSMNz4POPSGw03bpB5Zx99vh59ugT4P6vHSJVVaDKQcLuZyhbY38w==,
       }
     peerDependencies:
       "@base-ui/react": ^1.9.0
@@ -5096,7 +5096,7 @@ packages:
       "@mui/icons-material": ^9.4.0
       "@mui/material": ^9.3.1
       notistack: ^3.0.2
-      pankosmia-rcl: ^0.8.6
+      pankosmia-rcl: ^0.8.8
       react: ^19.2.8
       react-dom: ^19.2.8
       react-router-dom: ^6.27.0
@@ -10202,7 +10202,7 @@ snapshots:
       - immer
       - supports-color
 
-  pankosmia-bcv-muncher@0.2.21(00fc05015f13d31aced77b958d818f39):
+  pankosmia-bcv-muncher@0.2.23(00fc05015f13d31aced77b958d818f39):
     dependencies:
       "@base-ui/react": 1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       "@emotion/react": 11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0)
